@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="de" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Vier Zellen und zwei Gruppierungen</title><desc id="svg-desc">Die Wertefolge 2, 2, 8, 8 ergibt gemischte Gruppen mit Mittelwerten 5 und 5 oder benachbarte Gruppen mit 2 und 8.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Vier Zellen und zwei Gruppierungen</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="94" y="160" width="159" height="79" fill="#155d82"/>
+<text x="173.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">2</text>
+<rect x="296" y="160" width="159" height="79" fill="#155d82"/>
+<text x="375.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">2</text>
+<rect x="498" y="160" width="159" height="79" fill="#236650"/>
+<text x="577.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">8</text>
+<rect x="700" y="160" width="159" height="79" fill="#236650"/>
+<text x="779.5" y="208.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">8</text>
+<path d="M253 199 L296 199" fill="none" stroke="#647181" stroke-width="3"/>
+<path d="M455 199 L498 199" fill="none" stroke="#647181" stroke-width="3"/>
+<path d="M657 199 L700 199" fill="none" stroke="#647181" stroke-width="3"/>
+<rect x="94" y="298" width="361" height="64" fill="#d9e6eb"/>
+<text x="274.5" y="339.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Nachbarn: 2</text>
+<rect x="498" y="298" width="361" height="64" fill="#d9e6eb"/>
+<text x="678.5" y="339.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Nachbarn: 8</text>
+<rect x="94" y="438" width="361" height="64" fill="#d9e6eb"/>
+<text x="274.5" y="479.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Mischung 2 + 8 → 5</text>
+<rect x="498" y="438" width="361" height="64" fill="#d9e6eb"/>
+<text x="678.5" y="479.0" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Mischung 2 + 8 → 5</text>
+</g></svg>

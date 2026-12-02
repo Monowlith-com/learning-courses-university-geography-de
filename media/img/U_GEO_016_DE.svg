@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" lang="de" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Zwei Gründe für eine gemiedene Route</title><desc id="svg-desc">Zwei Fälle von Meidung werden nach Beleuchtung und baulicher Barriere unterschieden.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="system-ui, Arial, sans-serif">
+<text x="48" y="66" fill="#17283c" font-size="35" text-anchor="start" font-weight="700">Zwei Gründe für eine gemiedene Route</text>
+<path d="M48 91 L912 91" fill="none" stroke="#c7cfd6" stroke-width="2"/>
+<rect x="59" y="178" width="334" height="81" fill="#d9e6eb"/>
+<text x="226.0" y="227.5" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Abends dunkel</text>
+<path d="M403 218 L501 218" fill="none" stroke="#155d82" stroke-width="4"/>
+<path d="M486.0 211.0 L501 218 L486.0 225.0" fill="none" stroke="#155d82" stroke-width="4"/>
+<rect x="515" y="178" width="381" height="81" fill="#155d82"/>
+<text x="705.5" y="227.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Licht und Tageszeit</text>
+<rect x="59" y="337" width="334" height="81" fill="#d9e6eb"/>
+<text x="226.0" y="386.5" fill="#17283c" font-size="26" text-anchor="middle" font-weight="500">Stufen am Weg</text>
+<path d="M403 377 L501 377" fill="none" stroke="#236650" stroke-width="4"/>
+<path d="M486.0 370.0 L501 377 L486.0 384.0" fill="none" stroke="#236650" stroke-width="4"/>
+<rect x="515" y="337" width="381" height="81" fill="#236650"/>
+<text x="705.5" y="386.5" fill="#fff" font-size="26" text-anchor="middle" font-weight="500">Bauliche Barriere</text>
+<text x="48" y="550" fill="#17283c" font-size="23" text-anchor="start" font-weight="500">Beide Beobachtungen betreffen dieselbe Unterführung.</text>
+</g></svg>
