@@ -1,24 +1,27 @@
 ---
-document_id: "university_geography_de:studienweg"
-series_id: "university_geography_de:_index"
-series_part: 22
-document_version: "1.0.1"
-created: "2026-11-27"
-updated: "2026-12-02"
-title: "Studienweg"
-author: "Stephan Kühn"
-document_type: "Begleitmaterial"
-project_name: "Learning Courses"
-course: "Geografie"
-language: "de"
-group: "Kursmaterial"
-study_level: "Bachelor-Grundlagen"
-study_role: "Kursbegleitung"
-categories: ["Bildung/Lernkurse", "Universität/Geografie"]
-keywords: ["Studienweg"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-geography-de"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_geography_de:studienweg
+series_id: university_geography_de:_index
+series_part: 26
+document_version: 1.0.2
+created: '2026-11-27'
+updated: '2026-12-03'
+title: Studienweg
+author: Stephan Kühn
+document_type: Begleitmaterial
+project_name: Learning Courses
+course: Geografie
+language: de
+group: Kursmaterial
+study_level: Bachelor-Grundlagen
+study_role: Kursbegleitung
+categories:
+- Bildung/Lernkurse
+- Universität/Geografie
+keywords:
+- Studienweg
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-geography-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Studienweg {#studienweg}
@@ -39,11 +42,19 @@ In [GIS](30-M04-L01.md) setzt du Bezugssystem und Geometrie praktisch ein. [Fern
 
 Die Projekte trainieren Auswahl der Untersuchungseinheit, Szenarienvergleich und Ergebnisgrenzen. Prüfe für deine Abgabe, ob Einheiten, Eingabedaten, Annahmen und Zwischenwerte vollständig sind. Erkläre einen Befund, der sich bei Parameteränderung hält, und einen, der davon abhängt.
 
+**Bachelor-Wahlprofil und Bachelor–Master-Brücke:** Beginne M7 nach M4–M6. Prüfe, ob du Wahrscheinlichkeiten, gewichtete Mittel, Referenzstichproben und räumliche Autokorrelation erklären kannst. Wiederhole M2-L3, M4-L3 und M5-L1 bei Bedarf. M7-L1 verbindet physische und Humangeografie; M7-L2/L3 vertiefen Methoden zur eigenständigen Forschung, M7-L4 die räumliche Planung. Erstelle als Abschluss eine dokumentierte Modell- oder Kartenprüfung und begründe die Unsicherheit. Betreute Geländearbeit, Hochschulpraktika und eine Masterarbeit ersetzt der Kurs nicht.
+
 ## Curriculare Orientierung {#S3}
 
 - [Universität Heidelberg – Modulhandbuch zum Bachelorstudiengang Geographie](<https://backend.chemgeo.uni-heidelberg.de/de/dokumente/mhb-bsc-geographie13112019-aktuelle-version/download>) · 13.11.2019; B.Sc. 100 %; Grundlagen Physische und Humangeographie, Geoinformatik, Gelände und Angewandte Geographie · Zuletzt abgerufen: 2026-11-27
 - [Freie Universität Berlin – Studien- und Prüfungsordnung Geographische Wissenschaften](<https://www.fu-berlin.de/service/zuvdocs/amtsblatt/2024/ab072024.pdf>) · Amtsblatt 07/2024, § 8 und Anlage 1; Studienbereiche und Modulbeschreibungen, ab WS 2024/25 · Zuletzt abgerufen: 2026-11-27
 - [Universität Zürich – Bachelorstudiengang Geographie 120 ECTS ab HS26](<https://www.geo.uzh.ch/dam/jcr%3A36c7d518-ffd2-4bfd-83ff-42a78fa16e88/Uebersicht_BSc_GEO_HS2025_120ECTS.pdf>) · Studienplan ab HS 2026 laut Dokumentkopf; GEO 111–123, 231–246 sowie Vertiefungen, S. 1–2 · Zuletzt abgerufen: 2026-11-27
 - [University of Oxford – Geography Course Information Sheet, 2026 entry](<https://www.ox.ac.uk/sites/files/oxford/field/field_document/Geography%20CIS%202026-entry.pdf>) · Abschnitt Course structure; Kernkurse im ersten Jahr, Geländeübungen, spätere Wahlkurse und eigenständige Forschungsarbeit · Zuletzt abgerufen: 2026-11-27
+
+- [Freie Universität Berlin – Geographische Wissenschaften, B.Sc.](<https://www.fu-berlin.de/studium/studienangebot/grundstaendige/geographische_wissenschaft_mono/index.html>) · Modulübersicht: Grundlagen, empirische Methoden, räumliche Planung, Projekte · Zuletzt abgerufen: 2026-12-03
+- [University College London – Geography BSc, 2026 entry](<https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/geography-bsc-2026>) · Pflichtgrundlagen, Forschungsdesign und Wahlmodule zu Fernerkundung, Gefahren, Geocomputation · Zuletzt abgerufen: 2026-12-03
+- [University of British Columbia – Major in Environment and Sustainability](<https://geog.ubc.ca/undergraduate/ba-environment-sustainability/major/>) · Bachelor: Umweltkonzentration sowie Pflichtanteil Forschung und Methoden · Zuletzt abgerufen: 2026-12-03
+- [Universität Bonn – M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/master/msc>) · Aufbau: Forschungsspektrum, Wissenschaftstheorie, Methoden und Wahl der Vertiefung · Zuletzt abgerufen: 2026-12-03
+- [Utrecht University – Spatial Planning: Courses](<https://students.uu.nl/en/geo/spatial-planning/academics/courses>) · Master: Planungstheorie, nachhaltige Städte, fortgeschrittene Methodik und Wahlangebote · Zuletzt abgerufen: 2026-12-03
 
 [Kursübersicht](20-Overview.md) · [Quellenverzeichnis](60-Sources.md)

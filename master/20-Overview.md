@@ -1,24 +1,27 @@
 ---
-document_id: "university_geography_de:_index"
-series_id: "university_geography_de:_index"
+document_id: university_geography_de:_index
+series_id: university_geography_de:_index
 series_part: 2
-document_version: "1.0.1"
-created: "2026-11-27"
-updated: "2026-12-02"
-title: "Universität · Geografie"
-author: "Stephan Kühn"
-document_type: "Kursübersicht"
-project_name: "Learning Courses"
-course: "Geografie"
-language: "de"
-group: "Kursmaterial"
-study_level: "Bachelor-Grundlagen"
-study_role: "Kursbegleitung"
-categories: ["Bildung/Lernkurse", "Universität/Geografie"]
-keywords: ["Geografie"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-geography-de"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.2
+created: '2026-11-27'
+updated: '2026-12-03'
+title: Universität · Geografie
+author: Stephan Kühn
+document_type: Kursübersicht
+project_name: Learning Courses
+course: Geografie
+language: de
+group: Kursmaterial
+study_level: Bachelor-Grundlagen
+study_role: Kursbegleitung
+categories:
+- Bildung/Lernkurse
+- Universität/Geografie
+keywords:
+- Geografie
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-geography-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Kursübersicht – Universität · Geografie {#kurseinstieg}
@@ -27,7 +30,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 Dieser zweisprachige Kurs vermittelt Grundlagen der Geografie auf Hochschulniveau und erprobt sie in zwei fachübergreifenden Fallarbeiten. Er richtet sich an Studieninteressierte, Einsteigerinnen und Einsteiger und Personen im Selbststudium. Grundrechenarten, Prozentrechnung und Koordinaten reichen zum Einstieg. Ein GIS ist für die Handrechnungen nicht nötig.
 
-Du lernst, Karten und Daten auf Maßstab, Herkunft und Zeitbezug zu prüfen, physische und gesellschaftliche Prozesse räumlich zu erklären und Schlussfolgerungen an Unsicherheiten zu messen. Sechs Module umfassen 19 Lektionen. Zu jeder Lektion gehören eine Grafik, ein durchgearbeitetes Beispiel sowie drei Aufgaben mit aufklappbaren Lösungen.
+Du lernst, Karten und Daten auf Maßstab, Herkunft und Zeitbezug zu prüfen, physische und gesellschaftliche Prozesse räumlich zu erklären und Schlussfolgerungen an Unsicherheiten zu messen. Sieben Module umfassen 23 Lektionen. Zu jeder Lektion gehören eine Grafik, ein durchgearbeitetes Beispiel sowie drei Aufgaben mit aufklappbaren Lösungen.
 
 ## Module und Lektionen {#S2}
 
@@ -79,6 +82,15 @@ Regenwasser und Grünflächenzugang mit Szenarien und Sensitivität bearbeiten.
 
 - [M6-L1 – Projekt: Regenwasser im Stadtquartier](30-M06-L01.md)
 - [M6-L2 – Projekt: Zugang zu Grünflächen](30-M06-L02.md)
+
+### M7 – Räumliche Forschung und Planung
+
+Wahlvertiefung nach den Grundlagen: Risiko, Landbedeckungsvalidierung, räumliche Modellprüfung und Planungsverfahren.
+
+- [M7-L1 – Naturgefahren, Exposition und Vulnerabilität](30-M07-L01.md)
+- [M7-L2 – Landbedeckung klassifizieren und validieren](30-M07-L02.md)
+- [M7-L3 – Räumliche Modellprüfung und blockierte Kreuzvalidierung](30-M07-L03.md)
+- [M7-L4 – Räumliche Planung und Mehrkriterienanalyse](30-M07-L04.md)
 
 ## Kursbegleitung {#S3}
 

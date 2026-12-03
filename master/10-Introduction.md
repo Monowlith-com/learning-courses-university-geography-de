@@ -2,9 +2,9 @@
 document_id: university_geography_de:introduction
 series_id: university_geography_de:_index
 series_part: 1
-document_version: 1.0.0
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Einführung – Universität · Geografie
 author: Stephan Kühn
 document_type: Einführung
@@ -57,6 +57,8 @@ Geologie und Hydrologie erklären Materialien, Relief und Wasserbewegung. Meteor
 ## Ausblick {#S8}
 
 Geografisches Arbeiten verbindet die Beobachtung einer räumlichen Situation mit einer prüfbaren Erklärung und einer begründeten Einschätzung ihrer Reichweite. Die [Kursübersicht](20-Overview.md) führt von Karten, Maßstab und grundlegenden Prozessen über Geoinformatik und empirische Methoden zu zwei Fallarbeiten, in denen diese Denkweise angewendet wird.
+
+Das anschließende [Vertiefungsmodul](30-M07-L01.md) führt von Risikoanalyse und Fernerkundungsvalidierung zu räumlicher Modellprüfung und Planungsentscheidungen.
 
 ## Quellen {#S9}
 
