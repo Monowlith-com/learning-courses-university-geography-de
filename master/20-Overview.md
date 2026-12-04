@@ -2,7 +2,7 @@
 document_id: university_geography_de:_index
 series_id: university_geography_de:_index
 series_part: 2
-document_version: 1.0.3
+document_version: 1.0.7
 created: '2026-11-27'
 updated: '2026-12-04'
 title: Universität · Geografie
@@ -30,7 +30,7 @@ license: CC BY-NC-SA 4.0 International
 
 Dieser zweisprachige Kurs vermittelt Grundlagen der Geografie auf Hochschulniveau und erprobt sie in zwei fachübergreifenden Fallarbeiten. Er richtet sich an Studieninteressierte, Einsteigerinnen und Einsteiger und Personen im Selbststudium. Grundrechenarten, Prozentrechnung und Koordinaten reichen zum Einstieg. Ein GIS ist für die Handrechnungen nicht nötig.
 
-Du lernst, Karten und Daten auf Maßstab, Herkunft und Zeitbezug zu prüfen, physische und gesellschaftliche Prozesse räumlich zu erklären und Schlussfolgerungen an Unsicherheiten zu messen. Acht Module umfassen 26 Lektionen. Zu jeder Lektion gehören eine Grafik, ein durchgearbeitetes Beispiel sowie drei Aufgaben mit aufklappbaren Lösungen.
+Du lernst, Karten und Daten auf Maßstab, Herkunft und Zeitbezug zu prüfen, physische und gesellschaftliche Prozesse räumlich zu erklären und Schlussfolgerungen an Unsicherheiten zu messen. Dreizehn Module umfassen 36 Lektionen. Zu jeder Lektion gehören eine Grafik, ein durchgearbeitetes Beispiel sowie drei Aufgaben mit aufklappbaren Lösungen.
 
 ## Module und Lektionen {#S2}
 
@@ -99,6 +99,39 @@ Hydrologische Modelle prüfen, räumlich interpolieren und ein eigenständiges F
 - [M8-L1 – Hydrologische Modelle und Modellprüfung](30-M08-L01.md)
 - [M8-L2 – Räumliche Interpolation und Unsicherheit](30-M08-L02.md)
 - [M8-L3 – Eigenständiges Forschungsprojekt und Datennachweis](30-M08-L03.md)
+
+### M9 – Umweltwandel und adaptive Entscheidungen
+
+- [M9-L1 – Fernerkundungszeitreihen und Veränderungsnachweis](30-M09-L01.md)
+- [M9-L2 – Klimarisikoszenarien und adaptive Planung](30-M09-L02.md)
+
+### M10 – Prozessmodelle der Physischen Geografie {#M10}
+
+Flussenergie und Bodenabtrag modellieren; physikalische Annahmen und Bilanzgrenzen prüfen.
+
+- [M10-L1 – Flussleistung und Gerinnedynamik](30-M10-L01.md)
+- [M10-L2 – Bodenerosion mit RUSLE modellieren](30-M10-L02.md)
+
+### M11 – Vertiefte Stadt- und Sozialgeografie {#M11}
+
+Verkehrsströme und Wohnverteilung mit eigenständigen quantitativen Modellen untersuchen.
+
+- [M11-L1 – Räumliche Interaktion und Gravitationsmodelle](30-M11-L01.md)
+- [M11-L2 – Wohnsegregation und räumliche Ungleichheit](30-M11-L02.md)
+
+### M12 – Regionale Wirtschaftsentwicklung und Verflechtungen {#M12}
+
+Beschäftigungsentwicklung und Wertschöpfung mit regionalökonomischen Modellen untersuchen.
+
+- [M12-L1 – Regionale Beschäftigungsdynamik mit Shift-Share](30-M12-L01.md)
+- [M12-L2 – Räumliche Wertschöpfung und Input-Output-Modelle](30-M12-L02.md)
+
+### M13 – Klima- und Landschaftsökologie {#M13}
+
+Energieflüsse und ökologische Konnektivität quantitativ untersuchen.
+
+- [M13-L1 – Oberflächenenergiebilanz und Mikroklima](30-M13-L01.md)
+- [M13-L2 – Habitatfragmentierung und effektive Maschenweite](30-M13-L02.md)
 
 ## Kursbegleitung {#S3}
 

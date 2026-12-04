@@ -1,8 +1,8 @@
 ---
 document_id: university_geography_de:studienweg
 series_id: university_geography_de:_index
-series_part: 29
-document_version: 1.0.3
+series_part: 39
+document_version: 1.0.7
 created: '2026-11-27'
 updated: '2026-12-04'
 title: Studienweg
@@ -34,6 +34,15 @@ Bearbeite [Relief und Flüsse](30-M02-L01.md) bis [Boden](30-M02-L04.md) im Zusa
 
 In [GIS](30-M04-L01.md) setzt du Bezugssystem und Geometrie praktisch ein. [Fernerkundung](30-M04-L02.md) führt von Reflexion zu einem Index, [räumliche Statistik](30-M04-L03.md) von Nachbarschaft zu einer überprüfbaren Kennzahl. Plane erst danach die [Stichprobe](30-M05-L01.md) und [qualitative Erhebung](30-M05-L02.md). Stelle die Befunde in einer [kombinierten Auswertung](30-M05-L03.md) nebeneinander.
 
+- [M9 – Umweltwandel und adaptive Entscheidungen](30-M09-L01.md) — Nach M4, M7 und M8: Vergleiche Zeitreihen und entwickle anschließend einen Anpassungspfad. Ergänze das eigenständige Forschungsprojekt um eine unabhängige Veränderungsvalidierung und eine Verteilungsprüfung.
+
+- [M10 – Prozessmodelle der Physischen Geografie](30-M10-L01.md): Bachelor-Wahlvertiefung nach M2 und M8-L1; prüfe Energie- und Sedimentbilanzen.
+- [M11 – Vertiefte Stadt- und Sozialgeografie](30-M11-L01.md): Bachelor–Master-Brücke nach M3–M5; schätze Interaktionsmodelle und untersuche Wohnsegregation auf mehreren Maßstäben. Nutze anschließend M8-L3 für einen dokumentierten Forschungsbericht.
+
+- [M12 – Regionale Wirtschaftsentwicklung und Verflechtungen](30-M12-L01.md): Master-Vertiefung nach M3-L3, M4 und M5. Zerlege regionales Wachstum, bilanziere die Wertschöpfung und prüfe Referenzwahl, Modellannahmen und Verteilungsfolgen im Forschungsprojekt M8-L3.
+
+- [M13 – Klima- und Landschaftsökologie](30-M13-L01.md): Nach M2, M4 und M7-L2: bilanziere Oberflächenenergie und prüfe Habitatkonfiguration; vertiefe im Forschungsprojekt M8-L3.
+
 ## Schwerpunkte und Selbstprüfung {#S2}
 
 - Physischer Schwerpunkt: [Klima](30-M02-L02.md), [Wasserhaushalt](30-M02-L03.md), [Boden](30-M02-L04.md) und [Regenwasserprojekt](30-M06-L01.md).
@@ -63,3 +72,11 @@ Die Projekte trainieren Auswahl der Untersuchungseinheit, Szenarienvergleich und
 - [Universität Zürich – MSc Geographie, Modulkatalog 21.09.2026](<https://www.mnf.uzh.ch/dam/jcr%3A5f015297-6653-48f1-80f6-41b70e72322e/GEO_MSc_Modulkatalog_2026-09-21.pdf>) · GEO410/511/512, GEO475 Hydrologie und GEO877 räumliche Algorithmen, GEO885 GIS-Projekt · Zuletzt abgerufen: 2026-12-03
 
 [Kursübersicht](20-Overview.md) · [Quellenverzeichnis](60-Sources.md)
+
+- [Universität Bonn – BSc Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/bachelor/bsc>) · Studienstruktur, Methoden, Gelände und Wahlbereich · Zuletzt abgerufen: 2026-12-04
+- [UCL – Geography BSc](<https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/geography-bsc>) · Core and optional modules, dissertation · Zuletzt abgerufen: 2026-12-04
+- [UCL – Postgraduate modules](<https://www.ucl.ac.uk/social-historical-sciences/geography/study/postgraduate-taught/postgraduate-modules>) · Specialist postgraduate modules · Zuletzt abgerufen: 2026-12-04
+
+- [University College London – Geography BA (2026 entry)](<https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/geography-ba-2026>) · Core and optional modules, research methods and dissertation, lines 128–155 · Zuletzt abgerufen: 2026-12-04
+- [University College London – Undergraduate Modules](<https://www.ucl.ac.uk/social-historical-sciences/geography/study/undergraduate/undergraduate-modules>) · GEOG0023 Economic Geography; GEOG0024 Development Geography; illustrative module list · Zuletzt abgerufen: 2026-12-04
+- [Universität Bonn – Studienrichtungen M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studieninteressierte/master/studienrichtungen>) · Governance & Raum; Entwicklung & Globalisierung; selection in M3/M6 and M4, lines 18–56 · Zuletzt abgerufen: 2026-12-04
