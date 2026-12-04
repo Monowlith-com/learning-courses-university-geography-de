@@ -1,10 +1,10 @@
 ---
 document_id: university_geography_de:quellenverzeichnis
 series_id: university_geography_de:_index
-series_part: 27
-document_version: 1.0.2
+series_part: 30
+document_version: 1.0.3
 created: '2026-11-27'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -63,6 +63,17 @@ Die Fundstellen belegen Fachkonzepte und curriculare Entscheidungen. Rechendaten
 - [University of British Columbia – Major in Environment and Sustainability](<https://geog.ubc.ca/undergraduate/ba-environment-sustainability/major/>) · Bachelor: Umweltkonzentration sowie Pflichtanteil Forschung und Methoden · Zuletzt abgerufen: 2026-12-03 · Verwendung: [Studienweg](50-Study-Path.md)
 - [Universität Bonn – M.Sc. Geographie](<https://www.geographie.uni-bonn.de/de/studium/studiengaenge/master/msc>) · Aufbau: Forschungsspektrum, Wissenschaftstheorie, Methoden und Wahl der Vertiefung · Zuletzt abgerufen: 2026-12-03 · Verwendung: [Studienweg](50-Study-Path.md)
 - [Utrecht University – Spatial Planning: Courses](<https://students.uu.nl/en/geo/spatial-planning/academics/courses>) · Master: Planungstheorie, nachhaltige Städte, fortgeschrittene Methodik und Wahlangebote · Zuletzt abgerufen: 2026-12-03 · Verwendung: [Studienweg](50-Study-Path.md)
+
+- [Harmel, Baffaut & Douglas-Mankin – Review and development of ASABE Engineering Practice 621](<https://pubs.usgs.gov/publication/70199027>) · Abstract; Modellzweck, getrennte Kalibrierung, Validierung und Leistungsmaße · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L1](30-M08-L01.md)
+- [USGS – Can hydrological models benefit from using global soil moisture, evapotranspiration, and runoff products as calibration targets?](<https://www.usgs.gov/publications/can-hydrological-models-benefit-using-global-soil-moisture-evapotranspiration-and>) · 2023, Abstract: Mehrdeutigkeit der Kalibrierung anhand des Abflusses · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L1](30-M08-L01.md)
+- [QGIS Documentation 3.44 – Räumliche Analyse (Interpolation)](<https://doc.qgis.org/3.44/de/docs/gentle_gis_introduction/spatial_analysis_interpolation.html>) · Abschnitte 11.2–11.3: Interpolation, inverse Distanzgewichtung und Grenzen · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L2](30-M08-L02.md)
+- [UK Data Service – Prepare your data collection for deposit](<https://ukdataservice.ac.uk/help/deposit-data/prepare-your-data-for-deposit/>) · Dokumentation, Qualitätskontrolle, Anonymisierung und Metadaten · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L3](30-M08-L03.md)
+- [UK Data Service – Depositing data: FAQs](<https://ukdataservice.ac.uk/help/deposit-data/faqs-help-depositing-data-uk-data-service/>) · Abschnitt What is metadata? · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L3](30-M08-L03.md)
+- [Roberts et al. (2017) – Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure](<https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.02881>) · Abstract: Blockvalidierung bei abhängigen Beobachtungen · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L3](30-M08-L03.md)
+- [World Bank DIME Wiki – Difference-in-Differences](<https://dimewiki.worldbank.org/Difference-in-Differences>) · Overview und Equal Trends Assumption · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L3](30-M08-L03.md)
+- [USGS – Landsat Surface Temperature](<https://www.usgs.gov/landsat-missions/landsat-surface-temperature>) · Produktdefinition: Landoberflächentemperatur in Kelvin · Zuletzt abgerufen: 2026-12-03 · Verwendung: [M8-L3](30-M08-L03.md)
+- [Universität Heidelberg – Modulhandbuch Master Geographie](<https://www.uni-heidelberg.de/md/chemgeo/studium/geographie_master/modulhandbuch_master_geographie_aktuell.pdf>) · Forschungsgruppen FH/FP/FG, geographische Methoden GM · Zuletzt abgerufen: 2026-12-03 · Verwendung: [Studienweg](50-Study-Path.md)
+- [Universität Zürich – MSc Geographie, Modulkatalog 21.09.2026](<https://www.mnf.uzh.ch/dam/jcr%3A5f015297-6653-48f1-80f6-41b70e72322e/GEO_MSc_Modulkatalog_2026-09-21.pdf>) · GEO410/511/512, GEO475 Hydrologie und GEO877 räumliche Algorithmen, GEO885 GIS-Projekt · Zuletzt abgerufen: 2026-12-03 · Verwendung: [Studienweg](50-Study-Path.md)
 
 ## Zurück zum Kurs {#S2}
 

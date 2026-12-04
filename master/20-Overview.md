@@ -2,9 +2,9 @@
 document_id: university_geography_de:_index
 series_id: university_geography_de:_index
 series_part: 2
-document_version: 1.0.2
+document_version: 1.0.3
 created: '2026-11-27'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Universität · Geografie
 author: Stephan Kühn
 document_type: Kursübersicht
@@ -30,7 +30,7 @@ license: CC BY-NC-SA 4.0 International
 
 Dieser zweisprachige Kurs vermittelt Grundlagen der Geografie auf Hochschulniveau und erprobt sie in zwei fachübergreifenden Fallarbeiten. Er richtet sich an Studieninteressierte, Einsteigerinnen und Einsteiger und Personen im Selbststudium. Grundrechenarten, Prozentrechnung und Koordinaten reichen zum Einstieg. Ein GIS ist für die Handrechnungen nicht nötig.
 
-Du lernst, Karten und Daten auf Maßstab, Herkunft und Zeitbezug zu prüfen, physische und gesellschaftliche Prozesse räumlich zu erklären und Schlussfolgerungen an Unsicherheiten zu messen. Sieben Module umfassen 23 Lektionen. Zu jeder Lektion gehören eine Grafik, ein durchgearbeitetes Beispiel sowie drei Aufgaben mit aufklappbaren Lösungen.
+Du lernst, Karten und Daten auf Maßstab, Herkunft und Zeitbezug zu prüfen, physische und gesellschaftliche Prozesse räumlich zu erklären und Schlussfolgerungen an Unsicherheiten zu messen. Acht Module umfassen 26 Lektionen. Zu jeder Lektion gehören eine Grafik, ein durchgearbeitetes Beispiel sowie drei Aufgaben mit aufklappbaren Lösungen.
 
 ## Module und Lektionen {#S2}
 
@@ -91,6 +91,14 @@ Wahlvertiefung nach den Grundlagen: Risiko, Landbedeckungsvalidierung, räumlich
 - [M7-L2 – Landbedeckung klassifizieren und validieren](30-M07-L02.md)
 - [M7-L3 – Räumliche Modellprüfung und blockierte Kreuzvalidierung](30-M07-L03.md)
 - [M7-L4 – Räumliche Planung und Mehrkriterienanalyse](30-M07-L04.md)
+
+### M8 – Modellierung und eigenständige Forschung
+
+Hydrologische Modelle prüfen, räumlich interpolieren und ein eigenständiges Forschungsprojekt dokumentieren.
+
+- [M8-L1 – Hydrologische Modelle und Modellprüfung](30-M08-L01.md)
+- [M8-L2 – Räumliche Interpolation und Unsicherheit](30-M08-L02.md)
+- [M8-L3 – Eigenständiges Forschungsprojekt und Datennachweis](30-M08-L03.md)
 
 ## Kursbegleitung {#S3}
 
